@@ -1,0 +1,8 @@
+{
+  "subjects": ["Mathematics", "Physics", "Chemistry", "Biology"],
+  "standards": ["11th Std", "12th Std"],
+  "exams": ["JEE Mains", "JEE Advanced", "NEET"],
+  "chapters": ["Kinematics", "Laws of Motion", "Work Power Energy", "Electrostatics", "Magnetism", "Integrals", "Matrices", "Determinants", "Chemical Bonding", "Organic Chemistry"],
+  "topics": ["Relative Motion", "Friction", "Projectile Motion", "Electric Field", "Gauss Law", "Definite Integrals", "Indefinite Integrals", "Covalent Bond", "Alcohols and Phenols"],
+  "concepts": ["Conservation of Energy", "Newton's Third Law", "Vector Addition", "Superposition Principle", "Integration by Parts", "Substitution Method", "Hybridization", "Inductive Effect"]
+}

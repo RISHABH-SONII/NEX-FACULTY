@@ -1,0 +1,50 @@
+[
+  {
+    "id": "q_001",
+    "subject": "Mathematics",
+    "class": "12th Std",
+    "exam": "JEE Mains",
+    "questionType": "singleOption",
+    "submissionDate": "2024-05-01T10:00:00Z",
+    "previewLatex": "Find the value of $\\int_0^\\pi \\sin(x) dx$.",
+    "fullQuestionText": "Find the value of the integral of sin(x) from 0 to pi.",
+    "options": ["0", "1", "2", "pi"],
+    "answerText": "2",
+    "solutionText": "The integral of sin(x) is -cos(x). Evaluating from 0 to pi: -cos(pi) - (-cos(0)) = -(-1) - (-1) = 1 + 1 = 2.",
+    "status": "pending",
+    "tags": [
+      {
+        "id": "t1",
+        "type": "questionArea",
+        "region": { "x": 0.1, "y": 0.1, "width": 0.8, "height": 0.3 },
+        "source": { "filePath": "assets/images/loginLeftImage.png", "pageNumber": 1 }
+      },
+      {
+        "id": "t2",
+        "type": "optionArea",
+        "region": { "x": 0.1, "y": 0.45, "width": 0.4, "height": 0.1 },
+        "source": { "filePath": "assets/images/loginLeftImage.png", "pageNumber": 1 }
+      },
+      {
+        "id": "t3",
+        "type": "correctAnswerArea",
+        "region": { "x": 0.1, "y": 0.6, "width": 0.4, "height": 0.1 },
+        "source": { "filePath": "assets/images/loginLeftImage.png", "pageNumber": 1 }
+      }
+    ]
+  },
+  {
+    "id": "q_002",
+    "subject": "Physics",
+    "class": "11th Std",
+    "exam": "NEET",
+    "questionType": "multipleOption",
+    "submissionDate": "2024-05-02T11:30:00Z",
+    "previewLatex": "Which of the following are vector quantities?",
+    "fullQuestionText": "Identify vector quantities from the list.",
+    "options": ["Speed", "Velocity", "Mass", "Force"],
+    "answerText": "Velocity, Force",
+    "solutionText": "Velocity and Force have both magnitude and direction, making them vectors. Speed and Mass are scalars.",
+    "status": "approved"
+  }
+]
