@@ -318,6 +318,34 @@ Generates:
 - exam
 - question type
 
+## File Saver & Download System
+
+When final submission is triggered, the frontend automatically gathers all metadata, crops, and page graphics, packages them into a ZIP archive, and downloads it to the user's system:
+
+- **Naming Convention:** `NexFacultyDocs_[TIMESTAMP].zip` (e.g. `NexFacultyDocs_20260714_131455.zip`).
+- **Web Download:** Dynamically creates a Blob link and initiates a client-side anchor element click to trigger a single ZIP download.
+- **Desktop Download:** Identifies the system's `Downloads` folder and saves the compiled structure to `Downloads/NexFacultyDocs/[TIMESTAMP]/`.
+- **Zip Contents:**
+  - `artifacts.json`: Complete structural metadata containing normalized coordinates (`x_normalized`, `y_normalized`, `width_normalized`, `height_normalized`) and pixel-level crop coordinates.
+  - `processed/page_[NUMBER].png`: Complete pages containing single-page tagged regions (converted to PNG).
+  - `processed/page_[NUMBER].txt`: Complete page PNG file converted to a Base64 string.
+  - `processed/[STABLE_UUID].png`: Merged multi-page crops. Segmented regions spread across multiple pages (e.g. multi-page questions) are cropped, normalized to a matching width, vertically composited/merged, and saved as a single unified PNG.
+  - `processed/[STABLE_UUID].txt`: Merged PNG file converted to a Base64 string.
+
+## Client-Side PDF Rasterization
+
+To enable visual coordinate-based tagging of PDF documents on the web platform:
+
+- **Web Rasterizer (`pdf_rasterizer_web.dart`):** Communicates with custom Javascript code in the browser context via `dart:js` interop (`renderPdfPageToDataUrl`).
+- **Rendering Flow:** Converts PDF page buffers to high-resolution PNG data URLs at 2.0x scale, which are then decoded and rendered on the interactive tagging canvas.
+
+## Draft & State Persistence
+
+To prevent data loss during browser reloads or route switches:
+
+- **Submission Draft Storage (`draft_storage_service.dart`):** Automatically persists active categories, upload files, correct answer arrays, option counts, and tagging regions to `SharedPreferences` in JSON format.
+- **State Recovery:** Automatically restores the active session and draft progress during initialization.
+
 ---
 
 # Mathematical Rendering
